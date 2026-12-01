@@ -1,0 +1,10 @@
+{
+  "name": "@ricardo-br-it/stripe-dunning-pix-card-recovery-bot-v8",
+  "version": "1.0.0",
+  "description": "Automatically recovers failed Stripe & recurring invoices via smart WhatsApp, Teams, and Email Payment Links before subscriptions churn.",
+  "main": "index.js",
+  "bin": {
+    "stripe-dunning-pix-card-recovery-bot-v8": "./index.js"
+  },
+  "license": "MIT"
+}
